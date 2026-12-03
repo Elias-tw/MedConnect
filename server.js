@@ -8,7 +8,7 @@ const conectar = require('./DB');
 
 const app = express();
 const port = process.env.PORT || 5000;
-const host = '127.0.0.1';
+const host = '0.0.0.0';
 
 app.use(cors());
 app.use(express.json());
